@@ -15,35 +15,76 @@
 
 <body>
     <header>
-        <div class="container">
-            <nav class="desctop-navigation">
-                <img src="img/Logo.svg" alt="Nexcetn">
-                <ul class="desctop-navigation__list">
-                    <li class="desctop-navigation__list-element_active">
-                        <a href="#">Home</a>
-                    </li>
-                    <li>
-                        <a href="#">Service</a>
-                    </li>
-                    <li>
-                        <a href="#">Feature</a>
-                    </li>
-                    <li>
-                        <a href="#">Product</a>
-                    </li>
-                    <li>
-                        <a href="#">Testimonial</a>
-                    </li>
-                    <li>
-                        <a href="#">FAQ</a>
-                    </li>
-                </ul>
-                <div class="desctop-navigation__buttons">
-                    <button class="button_light-sm">Login</button>
-                    <button class="button_primary-sm">Sigin Up</button>
+        <nav class="desctop-navigation">
+            <div class="container">
+                <div class="desctop-navigation__wrap">
+                    <img src="img/Logo.svg" alt="Nexcetn">
+                    <ul class="navigation__list">
+                        <li class="desctop-navigation__list-element_active">
+                            <a href="#">Home</a>
+                        </li>
+                        <li>
+                            <a href="#">Service</a>
+                        </li>
+                        <li>
+                            <a href="#">Feature</a>
+                        </li>
+                        <li>
+                            <a href="#">Product</a>
+                        </li>
+                        <li>
+                            <a href="#">Testimonial</a>
+                        </li>
+                        <li>
+                            <a href="#">FAQ</a>
+                        </li>
+                    </ul>
+                    <div class="navigation__buttons">
+                        <button class="button_light-sm">Login</button>
+                        <button class="button_primary-sm">Sigin Up</button>
+                    </div>
                 </div>
-            </nav>
-        </div>
+            </div>
+        </nav>
+        <nav class="mobile-navigation">
+            <div class="mobile-navigation__wrap">
+                <div class="container">
+                    <div class="mobile-navigation__header">
+                        <img src="img/logo-sm.svg" alt="">
+                        <button class="mobile-navigation__header-button">
+                            <img src="img/menu-open.svg" alt="" class="icon_menu-open">
+                            <img src="img/menu-close.svg" alt="" class="icon_menu-close">
+                        </button>
+                    </div>
+                    <div class="mobile-navigation__content">
+                        <ul class="navigation__list">
+                            <li class="navigation__list-element_active">
+                                <a href="#">Home</a>
+                            </li>
+                            <li>
+                                <a href="#">Service</a>
+                            </li>
+                            <li>
+                                <a href="#">Feature</a>
+                            </li>
+                            <li>
+                                <a href="#">Product</a>
+                            </li>
+                            <li>
+                                <a href="#">Testimonial</a>
+                            </li>
+                            <li>
+                                <a href="#">FAQ</a>
+                            </li>
+                        </ul>
+                        <div class="navigation__buttons">
+                            <button class="button_light-sm">Login</button>
+                            <button class="button_primary-sm">Sigin Up</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
     </header>
     <main>
         <section class="promo">
@@ -260,6 +301,8 @@
             </div>
         </div>
     </footer>
+
+    <script src="main.js"></script>
 </body>
 
 </html>

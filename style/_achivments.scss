@@ -20,6 +20,9 @@
         flex-direction: column;
         gap: 40px;
     }
+    @media (max-width: variables.$breakpoint-sm) {
+        align-items: normal;
+    }
 }
 .achivments__content-header {
     p {
@@ -28,6 +31,9 @@
 
     @media (max-width: variables.$breakpoint-lg) {
         text-align: center;
+    }
+    @media (max-width: variables.$breakpoint-sm) {
+        text-align: left;
     }
 }
 .achivments__content-group {
@@ -39,6 +45,10 @@
     @media (max-width: variables.$breakpoint-lg) {
         grid-template-columns: repeat(2, 1fr);
         column-gap: 60px;
+    }
+    @media (max-width: variables.$breakpoint-lg) {
+        grid-template-columns: 1fr;
+        column-gap: 0;
     }
 }
 .achivments__item {

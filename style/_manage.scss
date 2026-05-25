@@ -56,6 +56,10 @@
         margin: 0 auto;
         gap: 16px;
     }
+
+    @media (max-width: variables.$breakpoint-md) {
+        width: 100%;
+    }
 }
 .manage__card-icon {
     position: relative;

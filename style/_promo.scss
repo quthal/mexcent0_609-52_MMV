@@ -2,10 +2,10 @@
 
 .promo {
     background: variables.$light;
-    padding: 96px 0px;
+    padding: 180px 0 96px;
 
     @media (max-width: variables.$breakpoint-md) {
-        padding: 60px 0px;
+        padding: 121px 0 60px;
     }
 } 
 
@@ -24,6 +24,12 @@
 
     @media (max-width: variables.$breakpoint-md) {
         flex-direction: column-reverse;
+    }
+
+    @media (max-width: variables.$breakpoint-sm) {
+        img {
+            width: 100%;
+        }
     }
 }
 
