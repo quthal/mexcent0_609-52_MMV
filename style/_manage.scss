@@ -1,7 +1,11 @@
 @use "variables";
 
 .manage {
-    padding: 50px 0px;
+    padding: 50px 0;
+
+    @media (max-width: variables.$breakpoint-md) {
+        padding: 40px 0;
+    }
 }
 .manage h2 {
     text-align: center;
@@ -12,10 +16,17 @@
 }
 .manage__cards {
     display: flex;
-    align-items: center;
     justify-content: center;
     gap: 24px;
+
+    @media (max-width: variables.$breakpoint-lg) {
+        gap: 12px;
+    }
+    @media (max-width: variables.$breakpoint-md) {
+        padding: 28px;
+    }
 }
+
 .manage__card{
     border-radius: 8px;
     box-shadow: variables.$box-shadow;
@@ -33,6 +44,17 @@
     p {
         font-size: 14px;
         line-height: 20px;
+    }
+
+    @media (max-width: variables.$breakpoint-xl) {
+        justify-content: space-around;
+    }
+
+    @media (max-width: variables.$breakpoint-lg) {
+        flex-direction: column;
+        width: 400px;
+        margin: 0 auto;
+        gap: 16px;
     }
 }
 .manage__card-icon {

@@ -1,10 +1,27 @@
+@use "variables";
+
 .unlock {
     padding: 50px 0;
+
+    @media (max-width: variables.$breakpoint-md) {
+        padding: 40px 0;
+    }
 }
 .unlock__content {
     display: flex;
     align-items: center;
     gap: 37px;
+
+    @media (max-width: variables.$breakpoint-lg) {
+        img {
+            width: 280px;
+        }
+    }
+
+    @media (max-width: variables.$breakpoint-md) {
+        flex-direction: column;
+        gap: 20px;
+    }
 }
 .unlock__group {
     max-width: 607px;
@@ -15,5 +32,11 @@
         margin-bottom: 32px;
         font-size: 14px;
         line-height: 20px;
+    }
+
+    @media (max-width: variables.$breakpoint-md) {
+        button {
+            width: 100%;
+        }
     }
 }

@@ -3,25 +3,38 @@
 .promo {
     background: variables.$light;
     padding: 96px 0px;
+
+    @media (max-width: variables.$breakpoint-md) {
+        padding: 60px 0px;
+    }
 } 
 
 .promo__content {
     display: flex;
     align-items: center;
     gap: 104px;
+
+    @media (max-width: variables.$breakpoint-lg) {
+        gap: 40px;
+
+        img {
+            width: 280px;
+        }
+    }
+
+    @media (max-width: variables.$breakpoint-md) {
+        flex-direction: column-reverse;
+    }
 }
 
-.promo__group p {
-    margin-bottom: 32px;
-}
+.promo__group {
+    p {
+        margin-bottom: 32px;
+    }
 
-.button_primary-xl {
-    font-family: "Inter", sans-serif;
-    background-color: variables.$primary;
-    padding: 14px 32px;
-    border-radius: 4px;
-    font-size: 16px;
-    line-height: 24px;
-    font-weight: 400;
-    color: variables.$light;
+    button {
+        @media (max-width: variables.$breakpoint-md) {
+            width: 100%;
+        }
+    }
 }

@@ -6,6 +6,10 @@
     margin-top: 50px;
     text-align: center;
 
+    @media (max-width: variables.$breakpoint-md) {
+        margin-top: 40px;
+    }
+
     h2 {
         margin-bottom: 32px;
     }

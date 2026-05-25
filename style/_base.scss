@@ -37,7 +37,7 @@ body {
 
 h1 {
     font-size: 64px;
-    line-height: 76px;
+    line-height: 119%;
     font-weight: 600;
     color: variables.$gray;
     margin-bottom: 16px;
@@ -46,11 +46,20 @@ h1 {
     span {
         color: variables.$primary;
     }
+
+    @media (max-width: variables.$breakpoint-lg) {
+        font-size: 48px;
+    }
+
+    @media (max-width: variables.$breakpoint-md) {
+        font-size: 32px;
+        letter-spacing: 0;
+    }
 }
 
 h2 {
     font-size: 36px;
-    line-height: 44px;
+    line-height: 122%;
     font-weight: 600;
     color: variables.$gray;
     margin-bottom: 8px;
@@ -59,19 +68,32 @@ h2 {
     span {
         color: variables.$primary;
     }
+
+    @media (max-width: variables.$breakpoint-md) {
+        font-size: 28px;
+        letter-spacing: 0;
+    }
 }
 
 h3 {
     font-size: 28px;
-    line-height: 36px;
+    line-height: 128%;
     letter-spacing: 1px;
     color: variables.$gray;
+
+    @media (max-width: variables.$breakpoint-md) {
+        letter-spacing: 0;
+    }
 }
 
 h4 {
     font-size: 20px;
-    line-height: 28px;
+    line-height: 140%;
     color: variables.$gray;
+
+    @media (max-width: variables.$breakpoint-md) {
+        letter-spacing: 0;
+    }
 }
 
 ul {
@@ -92,10 +114,6 @@ a {
 
 }
 
-.text-right {
-    text-align: right;
-}
-
 .button {
     cursor: pointer;
 }
@@ -106,7 +124,7 @@ a {
     padding: 10px 20px;
     border-radius: 6px;
     font-size: 14px;
-    line-height: 20px;
+    line-height: 143%;
     font-weight: 400;
     color: variables.$primary;
 }
@@ -117,9 +135,20 @@ a {
     padding: 10px 20px;
     border-radius: 6px;
     font-size: 14px;
-    line-height: 20px;
+    line-height: 143%;
     font-weight: 400;
     color: variables.$white;
+}
+
+.button_primary-xl {
+    font-family: "Inter", sans-serif;
+    background-color: variables.$primary;
+    padding: 14px 32px;
+    border-radius: 4px;
+    font-size: 16px;
+    line-height: 150%;
+    font-weight: 400;
+    color: variables.$light;
 }
 
 .button_icon {
